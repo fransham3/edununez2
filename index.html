@@ -178,33 +178,17 @@
 
         /* --- HERO --- */
         .hero {
-            position: relative;
-            min-height: 100vh;
-            padding: 9rem 3.5% 4rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            overflow: hidden;
-            background-color: var(--bg-navy);
-            background-image:
-                linear-gradient(100deg, rgba(8, 21, 41, 0.97) 35%, rgba(12, 31, 61, 0.82) 100%),
-                url('fondo.jpeg');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-        }
+    position: relative;
+    min-height: 100vh;
+    padding: 9rem 3.5% 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: none;
+}
 
-        /* Destello vertical a la derecha, como en el diseño */
-        .hero::after {
-            content: "";
-            position: absolute;
-            top: 0;
-            right: 0;
-            width: 30%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(111, 155, 255, 0.12));
-            pointer-events: none;
-        }
+     
+       
 
         .hero > * { position: relative; z-index: 1; }
 
